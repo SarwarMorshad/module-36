@@ -7,6 +7,7 @@ function App() {
       <Person name="Jane Smith" tech="Angular"></Person>
       <Sport></Sport>
       <Car></Car>
+      <Friend></Friend>
     </>
   );
 }
@@ -50,6 +51,14 @@ function Car() {
       }}
     >
       <h2>Car Name: Tesla</h2>
+    </div>
+  );
+}
+
+function Friend() {
+  return (
+    <div>
+      <h2>Friend Name: Alice</h2>
     </div>
   );
 }
