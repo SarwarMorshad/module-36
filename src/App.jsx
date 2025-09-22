@@ -7,7 +7,7 @@ function App() {
       <Person name="Jane Smith" tech="Angular"></Person>
       <Sport></Sport>
       <Car></Car>
-      <Friend></Friend>
+      <Friend name="Alice"></Friend>
     </>
   );
 }
@@ -55,10 +55,10 @@ function Car() {
   );
 }
 
-function Friend() {
+function Friend({ name }) {
   return (
     <div>
-      <h2>Friend Name: Alice</h2>
+      <h2>Friend Name: {name}</h2>
     </div>
   );
 }
