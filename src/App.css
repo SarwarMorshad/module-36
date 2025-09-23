@@ -41,7 +41,8 @@
   color: #888;
 }
 
-.person {
+.person,
+.friend {
   border: 2px solid #f00;
   border-radius: 8px;
   padding: 16px;

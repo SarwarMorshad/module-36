@@ -1,13 +1,17 @@
 import "./App.css";
+import Friend from "./Friend";
 
 function App() {
+  const friends = [
+    { id: 1, name: "abul", age: 23, job: "doctor" },
+    { id: 2, name: "babul", age: 24, job: "engineer" },
+    { id: 3, name: "cabul", age: 25, job: "teacher" },
+  ];
   return (
     <>
-      <Person name="John Doe" tech="React"></Person>
-      <Person name="Jane Smith" tech="Angular"></Person>
-      <Sport></Sport>
-      <Car></Car>
-      <Friend name="Alice"></Friend>
+      {friends.map((friend) => (
+        <Friend friend={friend} key={friend.id}></Friend>
+      ))}
     </>
   );
 }
@@ -51,14 +55,6 @@ function Car() {
       }}
     >
       <h2>Car Name: Tesla</h2>
-    </div>
-  );
-}
-
-function Friend({ name }) {
-  return (
-    <div>
-      <h2>Friend Name: {name}</h2>
     </div>
   );
 }
